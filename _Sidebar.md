@@ -3,11 +3,17 @@
 ### Getting Started
 - [🏠 Home](Home)
 - [🚀 Quick Start](Quickstart)
-
-### Documentation
 - [📚 Features](Features)
+
+### Architecture & API
 - [🏗️ Architecture](Architecture)
+- [💻 API Examples](API-Examples)
 - [🔒 Security](Security)
+
+### Features & Guides
+- [🏦 Bank Import](Bank-Import)
+- [🌐 Cross-Instance Shared Accounts](Cross-Instance-Shared-Accounts)
+- [🔄 Mirror Instances](Mirror-Instances)
 - [⚙️ Configuration](Configuration)
 
 ### Development
